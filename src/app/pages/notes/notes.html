@@ -1,1 +1,14 @@
 <p>notes works!</p>
+
+<section class="notes">
+  <h2>Notes</h2>
+
+  <ul class="notes__list">
+    @for (note of noteService.notes; track note.id) {
+    <li>
+      {{note.title}}
+    </li>
+    }
+
+  </ul>
+</section>
