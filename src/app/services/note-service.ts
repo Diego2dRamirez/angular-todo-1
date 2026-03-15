@@ -27,6 +27,16 @@ export class NoteService {
     ]
   }
 
+  updateTitle(id: string, newTitle: string) {
+    const updateNote = this.notes.find(note => note.id === id);
+    if (!updateNote) return;
+    updateNote.title = newTitle;
+  }
+  updateMarked(id: string) {
+    const updateNote = this.notes.find(note => note.id === id);
+    if (!updateNote) return;
+    updateNote.marked = !updateNote.marked;
+  }
   createID() {
     return Date.now().toString(36) + Math.random().toString(36).slice(2);
   }

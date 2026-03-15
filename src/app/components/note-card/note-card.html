@@ -1,4 +1,13 @@
 <article class="inputs">
-  <input type="checkbox" [checked]="note()?.marked">
-  <input type="text" class="card-title" [value]="note()?.title">
+  <input type="checkbox" 
+  [checked]="note()?.marked" 
+  (input)="updatedMarked(note()?.id)"
+ >
+  
+  <input 
+  type="text" 
+  class="card-title" 
+  [value]="note()?.title"
+  (input)="updateTitle(note()?.id, $event)"
+  >
 </article>
