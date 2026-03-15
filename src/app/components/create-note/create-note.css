@@ -1,0 +1,33 @@
+form {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border: 3px solid darkblue;
+  padding: 10rem;
+  border-radius: 3rem;
+  box-shadow: 0 0 10rem darkblue inset;
+}
+
+input {
+  padding: 2rem 5rem;
+  border-radius: 1rem;
+  box-shadow: 0 0 1rem #fff;
+  border: none;
+}
+input:focus{
+  outline: .5rem solid rgb(17, 255, 17);
+}
+
+button {
+  height: 100%;
+  background: green;
+  padding: 1rem;
+  border: none;
+  font-size: 3rem;
+  color: #fff;
+}
+button:hover{
+  cursor: pointer;
+  background: darkgreen;
+  transition: all;
+}

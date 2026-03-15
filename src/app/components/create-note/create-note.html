@@ -1,0 +1,11 @@
+<form (ngSubmit)="handleSubmit()">
+  <input 
+   type="text"
+   class="note-title"
+   placeholder="Nueva Tarea"
+   name="new-note"
+   [(ngModel)]="noteTitle"
+  >
+
+  <button class="create-btn">+</button>
+</form>

@@ -40,4 +40,8 @@ export class NoteService {
   createID() {
     return Date.now().toString(36) + Math.random().toString(36).slice(2);
   }
+
+  createNote(note: Note) {
+    this.notes.unshift(note)
+  }
 }
