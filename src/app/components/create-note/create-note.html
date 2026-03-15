@@ -1,11 +1,25 @@
-<form (ngSubmit)="handleSubmit()">
+<!-- <form (ngSubmit)="handleSubmit()"> -->
+<form [formGroup]="form" (ngSubmit)="handleSubmit()">
   <input 
    type="text"
    class="note-title"
    placeholder="Nueva Tarea"
    name="new-note"
-   [(ngModel)]="noteTitle"
-  >
+   formControlName="noteTitle"
+   >
+   <!-- [(ngModel)]="noteTitle" -->
+  <!-- Mensajes de error -->
+   @if(form.get('noteTitle')?.invalid && form.get('noteTitle')?.touched){
 
+   }
+    @if(form.get('noteTitle')?.errors?.['required']){
+
+      <small>El título es obligatorio.</small>
+    }
+      @if(form.get('noteTitle')?.errors?.['minlength']){
+        <small>
+        El título debe tener al menos 3 caracteres.
+      </small>
+      }
   <button class="create-btn">+</button>
 </form>
