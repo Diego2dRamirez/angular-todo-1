@@ -1,9 +1,10 @@
 import { Component } from '@angular/core';
 import { NoteService } from '../../services/note-service';
+import { NoteCard } from '../../components/note-card/note-card';
 
 @Component({
   selector: 'app-notes',
-  imports: [],
+  imports: [NoteCard],
   templateUrl: './notes.html',
   styleUrl: './notes.css',
 })

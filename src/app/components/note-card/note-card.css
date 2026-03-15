@@ -1,0 +1,34 @@
+.inputs {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+input[type="checkbox"] {
+  position: absolute;
+  right: 1rem;
+  transform: scale(2);
+}
+
+input[type="text"] {
+  padding: 1rem 4rem 1rem 2rem;
+  border-radius: .5rem;
+  background: gray;
+  color: white;
+  font-weight: bold;
+  font-size: 1.8rem;
+  outline: none;
+  border: none;
+}
+
+input[type="text"]:focus{
+  outline: 2px solid green;
+  background: rgb(223, 210, 210);
+  color: #000;
+}
+
+input[type="checkbox"]:checked ~ input[type="text"] {
+  background: rgb(18, 131, 18);
+  color: black;
+  border: 2px solid green;
+}
